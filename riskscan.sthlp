@@ -93,7 +93,9 @@ quasi-identifiers.  {it:varname} may not also appear in {varlist}.{p_end}
 {phang}{opt detail} lists the quasi-identifier combinations of the cells
 below the threshold, smallest first, one row per cell with its cell size,
 capped at 30 rows.  The values of the {opt sensitive()} variable are
-never printed, so the listing itself is safe to leave in a log.{p_end}
+never printed.  The listing does show the quasi-identifier values of each
+cell below k, including unique records, so treat a log that contains it as
+confidential.{p_end}
 
 
 {marker remarks}{...}
