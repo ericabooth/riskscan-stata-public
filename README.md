@@ -75,6 +75,10 @@ riskscan varlist [if] [in] [, k(#) flag(newvar) sensitive(varname) detail]
 | `r(l1_cells)` | cells with a single sensitive value (only with `sensitive()`) |
 | `r(varlist)` | the quasi-identifiers scanned (macro) |
 
+## Author
+
+Eric A. Booth, Sr Researcher, Texas 2036 (eric.a.booth@gmail.com).
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
