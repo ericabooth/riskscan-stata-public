@@ -32,7 +32,7 @@ ask for a flag.
 From GitHub:
 
 ```stata
-net install riskscan, from("https://raw.githubusercontent.com/ericabooth/riskscan-stata-public/main/") replace force
+net install riskscan, from("https://raw.githubusercontent.com/ericabooth/riskscan-stata-public/main/") replace
 help riskscan
 ```
 
