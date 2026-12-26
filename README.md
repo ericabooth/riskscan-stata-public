@@ -29,7 +29,11 @@ ask for a flag.
 
 ## Install
 
-From GitHub:
+```stata
+ssc install riskscan
+```
+
+To install the development version from this repository instead:
 
 ```stata
 net install riskscan, from("https://raw.githubusercontent.com/ericabooth/riskscan-stata-public/main/") replace
